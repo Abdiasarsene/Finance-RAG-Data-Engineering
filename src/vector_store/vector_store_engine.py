@@ -12,7 +12,7 @@ class VectorStoreEngine:
         # Vérifie que chaque vecteur a les champs nécessaires
         valid = []
         for v in vectors:
-            if all(k in v for k in ("vector", "chunk_id", "message_id", "content", "order", "lang")):
+            if all(k in v for    k in ("vector", "chunk_id", "message_id", "content", "order", "lang")):
                 valid.append(v)
             else:
                 logger.warning("Vecteur invalide", vector=v)

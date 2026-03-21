@@ -5,13 +5,6 @@ from src.core.config_loader import load_config
 from logs.logger import logger
 from metrics.monitoring import increment_errors, embedding_chunks_processed
 
-# # embedding metrics
-# embedding_chunks_processed = Gauge(
-#     "embedding_chunks_processed",
-#     "Number of chunks embedded per worker",
-#     ["worker"]
-# )
-
 # ====== EMBEDDING WORKER ======
 class EmbeddingWorker(BaseWorker):
     # Set up

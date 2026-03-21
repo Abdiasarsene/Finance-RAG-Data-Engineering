@@ -64,6 +64,7 @@ volumes:
   elastic_data:
   prometheus_data:
   elastic_logs_data:
+
 networks:
   finance-rag-de_finance-rag-backend:
     external: true

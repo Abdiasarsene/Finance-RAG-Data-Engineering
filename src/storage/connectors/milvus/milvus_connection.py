@@ -4,7 +4,6 @@ import yaml
 from logs.logger import logger
 from utils.config import settings
 
-
 # ====== MILVUS CONNECTION ======
 class MilvusConnection:
     """Handles connection and schema setup for Milvus vector database."""

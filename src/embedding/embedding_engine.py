@@ -12,7 +12,7 @@ class EmbeddingEngine:
 
     # Apply embedding
     def embed(self, text: str):
-        if not text.strip():
+        if not text.strip():    
             return [0.0] * self.dimension  # vector empty
         try:
             # Call API
